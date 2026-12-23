@@ -158,7 +158,7 @@ class OfflineSyncManager extends ChangeNotifier {
   OfflineSyncManager({
     required this.queue,
     TeclaApiClient? apiClient,
-    this.baseUrl = 'http://localhost:3000',
+    this.baseUrl = 'https://teclaviva-api.onrender.com',
     this.authToken,
   }) : _apiClient = apiClient ?? TeclaApiClient();
 

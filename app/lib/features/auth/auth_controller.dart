@@ -10,7 +10,7 @@ class AuthController extends ChangeNotifier {
     required this.storage,
     TeclaApiClient? apiClient,
     this.syncManager,
-    String defaultBaseUrl = 'http://localhost:3000',
+    String defaultBaseUrl = 'https://teclaviva-api.onrender.com',
   })  : _apiClient = apiClient ?? TeclaApiClient(),
         _apiBaseUrl = _normalizeUrl(defaultBaseUrl);
 

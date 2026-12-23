@@ -54,7 +54,8 @@ class AuthSession {
       user: AuthUser.fromJson(
         (json['user'] as Map<String, dynamic>?) ?? const {},
       ),
-      apiBaseUrl: (json['apiBaseUrl'] as String?) ?? 'http://localhost:3000',
+      apiBaseUrl: (json['apiBaseUrl'] as String?) ??
+          'https://teclaviva-api.onrender.com',
     );
   }
 

@@ -56,7 +56,8 @@ class _FoundationHomePageState extends State<FoundationHomePage> {
   StreamSubscription<MidiMessageEvent>? _midiSub;
   StreamSubscription<({int total, int unsynced})>? _dbCountsSub;
 
-  final _apiUrlController = TextEditingController(text: 'http://localhost:3000');
+  final _apiUrlController =
+      TextEditingController(text: 'https://teclaviva-api.onrender.com');
 
   PitchResult _latestPitch = PitchResult.unvoiced();
   bool _micActive = false;
